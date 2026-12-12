@@ -1,0 +1,11 @@
+Student_ID,Age,Gender,District,School_Type,Study_Hours,Attendance,Parent_Education,Family_Income,Internet_Access,Private_Tuition,Previous_GPA,SSC_Result,HSC_Result
+BD202501,18,Male,Dhaka,Public,6.5,95.0,Graduate,65000,Yes,Yes,4.85,4.90,4.95
+BD202502,18,Female,Chattogram,Private,5.5,90.0,Postgraduate,78000,Yes,Yes,4.70,4.80,4.85
+BD202503,17,male ,Dhaka,Private,7.0,96.0,Postgraduate,85000,yes,No,4.90,4.95,5.00
+BD202504,19,Female,Rajshahi,Public,4.0,82.0,Secondary,28000,No,No,4.10,4.20,4.15
+BD202505,18,Male,Sylhet,public ,5.0,88.0,Higher Secondary,42000,Yes,Yes,4.40,4.50,4.60
+BD202506,19, Female ,Khulna,Public,3.0,72.0,Primary,18000,No,No,3.50,3.60,3.55
+BD202507,18,Male,Rajshahi,Private,6.0,92.0,Graduate,55000,Yes,Yes,4.60,4.75,4.80
+BD202508,18,Female,Barishal,Public,4.5,85.0,Higher Secondary,,Yes,No,4.25,4.35,4.40
+BD202509,17,Male,Chattogram,Public,3.5,78.0,Secondary,24000,No,Yes,3.80,3.90,3.95
+BD202510,18,Female,Sylhet,Private,5.8,91.0,Graduate,60000,Yes,Yes,4.55,4.65,4.70

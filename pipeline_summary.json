@@ -1,0 +1,1488 @@
+{
+  "understanding": {
+    "shape": {
+      "rows": 10,
+      "columns": 14
+    },
+    "columns": [
+      "Student_ID",
+      "Age",
+      "Gender",
+      "District",
+      "School_Type",
+      "Study_Hours",
+      "Attendance",
+      "Parent_Education",
+      "Family_Income",
+      "Internet_Access",
+      "Private_Tuition",
+      "Previous_GPA",
+      "SSC_Result",
+      "HSC_Result"
+    ],
+    "dtypes": {
+      "Student_ID": "str",
+      "Age": "int64",
+      "Gender": "str",
+      "District": "str",
+      "School_Type": "str",
+      "Study_Hours": "float64",
+      "Attendance": "float64",
+      "Parent_Education": "str",
+      "Family_Income": "float64",
+      "Internet_Access": "str",
+      "Private_Tuition": "str",
+      "Previous_GPA": "float64",
+      "SSC_Result": "float64",
+      "HSC_Result": "float64"
+    },
+    "info": "<class 'pandas.DataFrame'>\nRangeIndex: 10 entries, 0 to 9\nData columns (total 14 columns):\n #   Column            Non-Null Count  Dtype  \n---  ------            --------------  -----  \n 0   Student_ID        10 non-null     str    \n 1   Age               10 non-null     int64  \n 2   Gender            10 non-null     str    \n 3   District          10 non-null     str    \n 4   School_Type       10 non-null     str    \n 5   Study_Hours       10 non-null     float64\n 6   Attendance        10 non-null     float64\n 7   Parent_Education  10 non-null     str    \n 8   Family_Income     9 non-null      float64\n 9   Internet_Access   10 non-null     str    \n 10  Private_Tuition   10 non-null     str    \n 11  Previous_GPA      10 non-null     float64\n 12  SSC_Result        10 non-null     float64\n 13  HSC_Result        10 non-null     float64\ndtypes: float64(6), int64(1), str(7)\nmemory usage: 1.2 KB",
+    "head": [
+      {
+        "Student_ID": "BD202501",
+        "Age": 18,
+        "Gender": "Male",
+        "District": "Dhaka",
+        "School_Type": "Public",
+        "Study_Hours": 6.5,
+        "Attendance": 95.0,
+        "Parent_Education": "Graduate",
+        "Family_Income": 65000.0,
+        "Internet_Access": "Yes",
+        "Private_Tuition": "Yes",
+        "Previous_GPA": 4.85,
+        "SSC_Result": 4.9,
+        "HSC_Result": 4.95
+      },
+      {
+        "Student_ID": "BD202502",
+        "Age": 18,
+        "Gender": "Female",
+        "District": "Chattogram",
+        "School_Type": "Private",
+        "Study_Hours": 5.5,
+        "Attendance": 90.0,
+        "Parent_Education": "Postgraduate",
+        "Family_Income": 78000.0,
+        "Internet_Access": "Yes",
+        "Private_Tuition": "Yes",
+        "Previous_GPA": 4.7,
+        "SSC_Result": 4.8,
+        "HSC_Result": 4.85
+      },
+      {
+        "Student_ID": "BD202503",
+        "Age": 17,
+        "Gender": "male ",
+        "District": "Dhaka",
+        "School_Type": "Private",
+        "Study_Hours": 7.0,
+        "Attendance": 96.0,
+        "Parent_Education": "Postgraduate",
+        "Family_Income": 85000.0,
+        "Internet_Access": "yes",
+        "Private_Tuition": "No",
+        "Previous_GPA": 4.9,
+        "SSC_Result": 4.95,
+        "HSC_Result": 5.0
+      },
+      {
+        "Student_ID": "BD202504",
+        "Age": 19,
+        "Gender": "Female",
+        "District": "Rajshahi",
+        "School_Type": "Public",
+        "Study_Hours": 4.0,
+        "Attendance": 82.0,
+        "Parent_Education": "Secondary",
+        "Family_Income": 28000.0,
+        "Internet_Access": "No",
+        "Private_Tuition": "No",
+        "Previous_GPA": 4.1,
+        "SSC_Result": 4.2,
+        "HSC_Result": 4.15
+      },
+      {
+        "Student_ID": "BD202505",
+        "Age": 18,
+        "Gender": "Male",
+        "District": "Sylhet",
+        "School_Type": "public ",
+        "Study_Hours": 5.0,
+        "Attendance": 88.0,
+        "Parent_Education": "Higher Secondary",
+        "Family_Income": 42000.0,
+        "Internet_Access": "Yes",
+        "Private_Tuition": "Yes",
+        "Previous_GPA": 4.4,
+        "SSC_Result": 4.5,
+        "HSC_Result": 4.6
+      },
+      {
+        "Student_ID": "BD202506",
+        "Age": 19,
+        "Gender": " Female ",
+        "District": "Khulna",
+        "School_Type": "Public",
+        "Study_Hours": 3.0,
+        "Attendance": 72.0,
+        "Parent_Education": "Primary",
+        "Family_Income": 18000.0,
+        "Internet_Access": "No",
+        "Private_Tuition": "No",
+        "Previous_GPA": 3.5,
+        "SSC_Result": 3.6,
+        "HSC_Result": 3.55
+      },
+      {
+        "Student_ID": "BD202507",
+        "Age": 18,
+        "Gender": "Male",
+        "District": "Rajshahi",
+        "School_Type": "Private",
+        "Study_Hours": 6.0,
+        "Attendance": 92.0,
+        "Parent_Education": "Graduate",
+        "Family_Income": 55000.0,
+        "Internet_Access": "Yes",
+        "Private_Tuition": "Yes",
+        "Previous_GPA": 4.6,
+        "SSC_Result": 4.75,
+        "HSC_Result": 4.8
+      },
+      {
+        "Student_ID": "BD202508",
+        "Age": 18,
+        "Gender": "Female",
+        "District": "Barishal",
+        "School_Type": "Public",
+        "Study_Hours": 4.5,
+        "Attendance": 85.0,
+        "Parent_Education": "Higher Secondary",
+        "Family_Income": null,
+        "Internet_Access": "Yes",
+        "Private_Tuition": "No",
+        "Previous_GPA": 4.25,
+        "SSC_Result": 4.35,
+        "HSC_Result": 4.4
+      },
+      {
+        "Student_ID": "BD202509",
+        "Age": 17,
+        "Gender": "Male",
+        "District": "Chattogram",
+        "School_Type": "Public",
+        "Study_Hours": 3.5,
+        "Attendance": 78.0,
+        "Parent_Education": "Secondary",
+        "Family_Income": 24000.0,
+        "Internet_Access": "No",
+        "Private_Tuition": "Yes",
+        "Previous_GPA": 3.8,
+        "SSC_Result": 3.9,
+        "HSC_Result": 3.95
+      },
+      {
+        "Student_ID": "BD202510",
+        "Age": 18,
+        "Gender": "Female",
+        "District": "Sylhet",
+        "School_Type": "Private",
+        "Study_Hours": 5.8,
+        "Attendance": 91.0,
+        "Parent_Education": "Graduate",
+        "Family_Income": 60000.0,
+        "Internet_Access": "Yes",
+        "Private_Tuition": "Yes",
+        "Previous_GPA": 4.55,
+        "SSC_Result": 4.65,
+        "HSC_Result": 4.7
+      }
+    ],
+    "tail": [
+      {
+        "Student_ID": "BD202501",
+        "Age": 18,
+        "Gender": "Male",
+        "District": "Dhaka",
+        "School_Type": "Public",
+        "Study_Hours": 6.5,
+        "Attendance": 95.0,
+        "Parent_Education": "Graduate",
+        "Family_Income": 65000.0,
+        "Internet_Access": "Yes",
+        "Private_Tuition": "Yes",
+        "Previous_GPA": 4.85,
+        "SSC_Result": 4.9,
+        "HSC_Result": 4.95
+      },
+      {
+        "Student_ID": "BD202502",
+        "Age": 18,
+        "Gender": "Female",
+        "District": "Chattogram",
+        "School_Type": "Private",
+        "Study_Hours": 5.5,
+        "Attendance": 90.0,
+        "Parent_Education": "Postgraduate",
+        "Family_Income": 78000.0,
+        "Internet_Access": "Yes",
+        "Private_Tuition": "Yes",
+        "Previous_GPA": 4.7,
+        "SSC_Result": 4.8,
+        "HSC_Result": 4.85
+      },
+      {
+        "Student_ID": "BD202503",
+        "Age": 17,
+        "Gender": "male ",
+        "District": "Dhaka",
+        "School_Type": "Private",
+        "Study_Hours": 7.0,
+        "Attendance": 96.0,
+        "Parent_Education": "Postgraduate",
+        "Family_Income": 85000.0,
+        "Internet_Access": "yes",
+        "Private_Tuition": "No",
+        "Previous_GPA": 4.9,
+        "SSC_Result": 4.95,
+        "HSC_Result": 5.0
+      },
+      {
+        "Student_ID": "BD202504",
+        "Age": 19,
+        "Gender": "Female",
+        "District": "Rajshahi",
+        "School_Type": "Public",
+        "Study_Hours": 4.0,
+        "Attendance": 82.0,
+        "Parent_Education": "Secondary",
+        "Family_Income": 28000.0,
+        "Internet_Access": "No",
+        "Private_Tuition": "No",
+        "Previous_GPA": 4.1,
+        "SSC_Result": 4.2,
+        "HSC_Result": 4.15
+      },
+      {
+        "Student_ID": "BD202505",
+        "Age": 18,
+        "Gender": "Male",
+        "District": "Sylhet",
+        "School_Type": "public ",
+        "Study_Hours": 5.0,
+        "Attendance": 88.0,
+        "Parent_Education": "Higher Secondary",
+        "Family_Income": 42000.0,
+        "Internet_Access": "Yes",
+        "Private_Tuition": "Yes",
+        "Previous_GPA": 4.4,
+        "SSC_Result": 4.5,
+        "HSC_Result": 4.6
+      },
+      {
+        "Student_ID": "BD202506",
+        "Age": 19,
+        "Gender": " Female ",
+        "District": "Khulna",
+        "School_Type": "Public",
+        "Study_Hours": 3.0,
+        "Attendance": 72.0,
+        "Parent_Education": "Primary",
+        "Family_Income": 18000.0,
+        "Internet_Access": "No",
+        "Private_Tuition": "No",
+        "Previous_GPA": 3.5,
+        "SSC_Result": 3.6,
+        "HSC_Result": 3.55
+      },
+      {
+        "Student_ID": "BD202507",
+        "Age": 18,
+        "Gender": "Male",
+        "District": "Rajshahi",
+        "School_Type": "Private",
+        "Study_Hours": 6.0,
+        "Attendance": 92.0,
+        "Parent_Education": "Graduate",
+        "Family_Income": 55000.0,
+        "Internet_Access": "Yes",
+        "Private_Tuition": "Yes",
+        "Previous_GPA": 4.6,
+        "SSC_Result": 4.75,
+        "HSC_Result": 4.8
+      },
+      {
+        "Student_ID": "BD202508",
+        "Age": 18,
+        "Gender": "Female",
+        "District": "Barishal",
+        "School_Type": "Public",
+        "Study_Hours": 4.5,
+        "Attendance": 85.0,
+        "Parent_Education": "Higher Secondary",
+        "Family_Income": null,
+        "Internet_Access": "Yes",
+        "Private_Tuition": "No",
+        "Previous_GPA": 4.25,
+        "SSC_Result": 4.35,
+        "HSC_Result": 4.4
+      },
+      {
+        "Student_ID": "BD202509",
+        "Age": 17,
+        "Gender": "Male",
+        "District": "Chattogram",
+        "School_Type": "Public",
+        "Study_Hours": 3.5,
+        "Attendance": 78.0,
+        "Parent_Education": "Secondary",
+        "Family_Income": 24000.0,
+        "Internet_Access": "No",
+        "Private_Tuition": "Yes",
+        "Previous_GPA": 3.8,
+        "SSC_Result": 3.9,
+        "HSC_Result": 3.95
+      },
+      {
+        "Student_ID": "BD202510",
+        "Age": 18,
+        "Gender": "Female",
+        "District": "Sylhet",
+        "School_Type": "Private",
+        "Study_Hours": 5.8,
+        "Attendance": 91.0,
+        "Parent_Education": "Graduate",
+        "Family_Income": 60000.0,
+        "Internet_Access": "Yes",
+        "Private_Tuition": "Yes",
+        "Previous_GPA": 4.55,
+        "SSC_Result": 4.65,
+        "HSC_Result": 4.7
+      }
+    ],
+    "column_groups": {
+      "identifier": [
+        "Student_ID"
+      ],
+      "numerical": [
+        "Age",
+        "Study_Hours",
+        "Attendance",
+        "Family_Income",
+        "Previous_GPA",
+        "SSC_Result",
+        "HSC_Result"
+      ],
+      "categorical": [
+        "Gender",
+        "District",
+        "School_Type",
+        "Parent_Education",
+        "Internet_Access",
+        "Private_Tuition"
+      ]
+    },
+    "describe_numerical": {
+      "Age": {
+        "count": 10.0,
+        "mean": 18.0,
+        "std": 0.6667,
+        "min": 17.0,
+        "25%": 18.0,
+        "50%": 18.0,
+        "75%": 18.0,
+        "max": 19.0
+      },
+      "Study_Hours": {
+        "count": 10.0,
+        "mean": 5.08,
+        "std": 1.3155,
+        "min": 3.0,
+        "25%": 4.125,
+        "50%": 5.25,
+        "75%": 5.95,
+        "max": 7.0
+      },
+      "Attendance": {
+        "count": 10.0,
+        "mean": 86.9,
+        "std": 7.6804,
+        "min": 72.0,
+        "25%": 82.75,
+        "50%": 89.0,
+        "75%": 91.75,
+        "max": 96.0
+      },
+      "Family_Income": {
+        "count": 9.0,
+        "mean": 50555.5556,
+        "std": 23990.16,
+        "min": 18000.0,
+        "25%": 28000.0,
+        "50%": 55000.0,
+        "75%": 65000.0,
+        "max": 85000.0
+      },
+      "Previous_GPA": {
+        "count": 10.0,
+        "mean": 4.365,
+        "std": 0.4565,
+        "min": 3.5,
+        "25%": 4.1375,
+        "50%": 4.475,
+        "75%": 4.675,
+        "max": 4.9
+      },
+      "SSC_Result": {
+        "count": 10.0,
+        "mean": 4.46,
+        "std": 0.4477,
+        "min": 3.6,
+        "25%": 4.2375,
+        "50%": 4.575,
+        "75%": 4.7875,
+        "max": 4.95
+      },
+      "HSC_Result": {
+        "count": 10.0,
+        "mean": 4.495,
+        "std": 0.4775,
+        "min": 3.55,
+        "25%": 4.2125,
+        "50%": 4.65,
+        "75%": 4.8375,
+        "max": 5.0
+      }
+    },
+    "describe_categorical": {
+      "Gender": {
+        "count": 10,
+        "unique": 4,
+        "top": "Male",
+        "freq": 4
+      },
+      "District": {
+        "count": 10,
+        "unique": 6,
+        "top": "Dhaka",
+        "freq": 2
+      },
+      "School_Type": {
+        "count": 10,
+        "unique": 3,
+        "top": "Public",
+        "freq": 5
+      },
+      "Parent_Education": {
+        "count": 10,
+        "unique": 5,
+        "top": "Graduate",
+        "freq": 3
+      },
+      "Internet_Access": {
+        "count": 10,
+        "unique": 3,
+        "top": "Yes",
+        "freq": 6
+      },
+      "Private_Tuition": {
+        "count": 10,
+        "unique": 2,
+        "top": "Yes",
+        "freq": 6
+      }
+    }
+  },
+  "cleaning_report": {
+    "initial_rows": 10,
+    "final_rows": 10,
+    "nulls_before": {
+      "Student_ID": 0,
+      "Age": 0,
+      "Gender": 0,
+      "District": 0,
+      "School_Type": 0,
+      "Study_Hours": 0,
+      "Attendance": 0,
+      "Parent_Education": 0,
+      "Family_Income": 1,
+      "Internet_Access": 0,
+      "Private_Tuition": 0,
+      "Previous_GPA": 0,
+      "SSC_Result": 0,
+      "HSC_Result": 0
+    },
+    "nulls_after": {
+      "Student_ID": 0,
+      "Age": 0,
+      "Gender": 0,
+      "District": 0,
+      "School_Type": 0,
+      "Study_Hours": 0,
+      "Attendance": 0,
+      "Parent_Education": 0,
+      "Family_Income": 0,
+      "Internet_Access": 0,
+      "Private_Tuition": 0,
+      "Previous_GPA": 0,
+      "SSC_Result": 0,
+      "HSC_Result": 0
+    },
+    "duplicate_records_before": 0,
+    "duplicate_student_ids_before": {
+      "count": 0,
+      "duplicate_ids": []
+    },
+    "incorrect_values_before": {
+      "Age": 0,
+      "Study_Hours": 0,
+      "Attendance": 0,
+      "Family_Income": 0,
+      "Previous_GPA": 0,
+      "SSC_Result": 0,
+      "HSC_Result": 0
+    },
+    "outliers_iqr": {
+      "Age": {
+        "lower_bound": 18.0,
+        "upper_bound": 18.0,
+        "count": 4,
+        "values": [
+          17.0,
+          19.0,
+          19.0,
+          17.0
+        ]
+      },
+      "Study_Hours": {
+        "lower_bound": 1.3875,
+        "upper_bound": 8.6875,
+        "count": 0,
+        "values": []
+      },
+      "Attendance": {
+        "lower_bound": 69.25,
+        "upper_bound": 105.25,
+        "count": 0,
+        "values": []
+      },
+      "Family_Income": {
+        "lower_bound": -27500.0,
+        "upper_bound": 120500.0,
+        "count": 0,
+        "values": []
+      },
+      "Previous_GPA": {
+        "lower_bound": 3.3312,
+        "upper_bound": 5.4813,
+        "count": 0,
+        "values": []
+      },
+      "SSC_Result": {
+        "lower_bound": 3.4125,
+        "upper_bound": 5.6125,
+        "count": 0,
+        "values": []
+      },
+      "HSC_Result": {
+        "lower_bound": 3.275,
+        "upper_bound": 5.775,
+        "count": 0,
+        "values": []
+      }
+    },
+    "numerical_validation_before": {
+      "Age": {
+        "expected_min": 14,
+        "expected_max": 25,
+        "actual_min": 17.0,
+        "actual_max": 19.0,
+        "null_count": 0,
+        "out_of_range_count": 0,
+        "valid": true
+      },
+      "Study_Hours": {
+        "expected_min": 0.0,
+        "expected_max": 16.0,
+        "actual_min": 3.0,
+        "actual_max": 7.0,
+        "null_count": 0,
+        "out_of_range_count": 0,
+        "valid": true
+      },
+      "Attendance": {
+        "expected_min": 0.0,
+        "expected_max": 100.0,
+        "actual_min": 72.0,
+        "actual_max": 96.0,
+        "null_count": 0,
+        "out_of_range_count": 0,
+        "valid": true
+      },
+      "Family_Income": {
+        "expected_min": 0.0,
+        "expected_max": 1000000.0,
+        "actual_min": 18000.0,
+        "actual_max": 85000.0,
+        "null_count": 1,
+        "out_of_range_count": 0,
+        "valid": true
+      },
+      "Previous_GPA": {
+        "expected_min": 0.0,
+        "expected_max": 5.0,
+        "actual_min": 3.5,
+        "actual_max": 4.9,
+        "null_count": 0,
+        "out_of_range_count": 0,
+        "valid": true
+      },
+      "SSC_Result": {
+        "expected_min": 0.0,
+        "expected_max": 5.0,
+        "actual_min": 3.6,
+        "actual_max": 4.95,
+        "null_count": 0,
+        "out_of_range_count": 0,
+        "valid": true
+      },
+      "HSC_Result": {
+        "expected_min": 0.0,
+        "expected_max": 5.0,
+        "actual_min": 3.55,
+        "actual_max": 5.0,
+        "null_count": 0,
+        "out_of_range_count": 0,
+        "valid": true
+      }
+    },
+    "numerical_validation_after": {
+      "Age": {
+        "expected_min": 14,
+        "expected_max": 25,
+        "actual_min": 17.0,
+        "actual_max": 19.0,
+        "null_count": 0,
+        "out_of_range_count": 0,
+        "valid": true
+      },
+      "Study_Hours": {
+        "expected_min": 0.0,
+        "expected_max": 16.0,
+        "actual_min": 3.0,
+        "actual_max": 7.0,
+        "null_count": 0,
+        "out_of_range_count": 0,
+        "valid": true
+      },
+      "Attendance": {
+        "expected_min": 0.0,
+        "expected_max": 100.0,
+        "actual_min": 72.0,
+        "actual_max": 96.0,
+        "null_count": 0,
+        "out_of_range_count": 0,
+        "valid": true
+      },
+      "Family_Income": {
+        "expected_min": 0.0,
+        "expected_max": 1000000.0,
+        "actual_min": 18000.0,
+        "actual_max": 85000.0,
+        "null_count": 0,
+        "out_of_range_count": 0,
+        "valid": true
+      },
+      "Previous_GPA": {
+        "expected_min": 0.0,
+        "expected_max": 5.0,
+        "actual_min": 3.5,
+        "actual_max": 4.9,
+        "null_count": 0,
+        "out_of_range_count": 0,
+        "valid": true
+      },
+      "SSC_Result": {
+        "expected_min": 0.0,
+        "expected_max": 5.0,
+        "actual_min": 3.6,
+        "actual_max": 4.95,
+        "null_count": 0,
+        "out_of_range_count": 0,
+        "valid": true
+      },
+      "HSC_Result": {
+        "expected_min": 0.0,
+        "expected_max": 5.0,
+        "actual_min": 3.55,
+        "actual_max": 5.0,
+        "null_count": 0,
+        "out_of_range_count": 0,
+        "valid": true
+      }
+    },
+    "actions_taken": [
+      "Imputed 1 missing value(s) in 'Family_Income' with median (55000.00)."
+    ]
+  },
+  "transformation_log": {
+    "type_corrections": [
+      "Cast 'Student_ID' to trimmed string.",
+      "Cast 'Age' to int64.",
+      "Cast continuous columns ['Study_Hours', 'Attendance', 'Family_Income', 'Previous_GPA', 'SSC_Result', 'HSC_Result'] to float64.",
+      "Trimmed whitespace on categorical string columns."
+    ],
+    "categorical_standardization": [
+      "Standardized 'Gender' values to canonical Title Case ('Male', 'Female').",
+      "Standardized 'Internet_Access' values to 'Yes' / 'No'.",
+      "Standardized 'Private_Tuition' values to 'Yes' / 'No'.",
+      "Normalized whitespace and Title Case for 'District'.",
+      "Normalized whitespace and Title Case for 'School_Type'.",
+      "Normalized whitespace and Title Case for 'Parent_Education'."
+    ],
+    "derived_columns": [
+      "Created 'GPA_Improvement' = HSC_Result - SSC_Result.",
+      "Created 'Average_Academic_GPA' = mean(Previous_GPA, SSC_Result, HSC_Result).",
+      "Created 'Performance_Tier' from HSC_Result thresholds.",
+      "Created 'Study_Intensity' ('Low', 'Moderate', 'High') from Study_Hours.",
+      "Created 'Income_Bracket' ('Low', 'Middle', 'High') from Family_Income."
+    ],
+    "resulting_columns": [
+      "Student_ID",
+      "Age",
+      "Gender",
+      "District",
+      "School_Type",
+      "Study_Hours",
+      "Attendance",
+      "Parent_Education",
+      "Family_Income",
+      "Internet_Access",
+      "Private_Tuition",
+      "Previous_GPA",
+      "SSC_Result",
+      "HSC_Result",
+      "GPA_Improvement",
+      "Average_Academic_GPA",
+      "Performance_Tier",
+      "Study_Intensity",
+      "Income_Bracket"
+    ],
+    "resulting_dtypes": {
+      "Student_ID": "str",
+      "Age": "int64",
+      "Gender": "str",
+      "District": "str",
+      "School_Type": "str",
+      "Study_Hours": "float64",
+      "Attendance": "float64",
+      "Parent_Education": "str",
+      "Family_Income": "float64",
+      "Internet_Access": "str",
+      "Private_Tuition": "str",
+      "Previous_GPA": "float64",
+      "SSC_Result": "float64",
+      "HSC_Result": "float64",
+      "GPA_Improvement": "float64",
+      "Average_Academic_GPA": "float64",
+      "Performance_Tier": "str",
+      "Study_Intensity": "str",
+      "Income_Bracket": "str"
+    }
+  },
+  "validation_report": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "schema_check",
+        "passed": true,
+        "details": {
+          "has_rows": true,
+          "row_count": 10,
+          "missing_columns": [],
+          "valid": true
+        }
+      },
+      {
+        "name": "completeness_check",
+        "passed": true,
+        "total_nulls": 0
+      },
+      {
+        "name": "uniqueness_check",
+        "passed": true,
+        "duplicate_rows": 0,
+        "duplicate_student_ids": 0
+      },
+      {
+        "name": "numeric_bounds_check",
+        "passed": true,
+        "violations": {}
+      }
+    ],
+    "errors": []
+  },
+  "eda": {
+    "kpis": {
+      "total_students": 10,
+      "avg_hsc_result": 4.5,
+      "avg_ssc_result": 4.46,
+      "avg_previous_gpa": 4.36,
+      "avg_study_hours": 5.08,
+      "avg_attendance": 86.9,
+      "avg_family_income": 51000.0,
+      "top_district": "Dhaka",
+      "top_district_avg_hsc": 4.97
+    },
+    "distributions": {
+      "gender": {
+        "Male": 5,
+        "Female": 5
+      },
+      "districts": [
+        {
+          "District": "Dhaka",
+          "student_count": 2,
+          "avg_hsc": 4.97,
+          "avg_ssc": 4.93,
+          "avg_previous_gpa": 4.88
+        },
+        {
+          "District": "Sylhet",
+          "student_count": 2,
+          "avg_hsc": 4.65,
+          "avg_ssc": 4.58,
+          "avg_previous_gpa": 4.47
+        },
+        {
+          "District": "Rajshahi",
+          "student_count": 2,
+          "avg_hsc": 4.47,
+          "avg_ssc": 4.47,
+          "avg_previous_gpa": 4.35
+        },
+        {
+          "District": "Barishal",
+          "student_count": 1,
+          "avg_hsc": 4.4,
+          "avg_ssc": 4.35,
+          "avg_previous_gpa": 4.25
+        },
+        {
+          "District": "Chattogram",
+          "student_count": 2,
+          "avg_hsc": 4.4,
+          "avg_ssc": 4.35,
+          "avg_previous_gpa": 4.25
+        },
+        {
+          "District": "Khulna",
+          "student_count": 1,
+          "avg_hsc": 3.55,
+          "avg_ssc": 3.6,
+          "avg_previous_gpa": 3.5
+        }
+      ],
+      "school_types": [
+        {
+          "School_Type": "Private",
+          "student_count": 4,
+          "avg_hsc": 4.84,
+          "avg_ssc": 4.79,
+          "avg_previous_gpa": 4.69
+        },
+        {
+          "School_Type": "Public",
+          "student_count": 6,
+          "avg_hsc": 4.27,
+          "avg_ssc": 4.24,
+          "avg_previous_gpa": 4.15
+        }
+      ],
+      "parent_education": [
+        {
+          "Parent_Education": "Primary",
+          "student_count": 1,
+          "avg_hsc": 3.55,
+          "avg_ssc": 3.6,
+          "avg_previous_gpa": 3.5
+        },
+        {
+          "Parent_Education": "Secondary",
+          "student_count": 2,
+          "avg_hsc": 4.05,
+          "avg_ssc": 4.05,
+          "avg_previous_gpa": 3.95
+        },
+        {
+          "Parent_Education": "Higher Secondary",
+          "student_count": 2,
+          "avg_hsc": 4.5,
+          "avg_ssc": 4.42,
+          "avg_previous_gpa": 4.33
+        },
+        {
+          "Parent_Education": "Graduate",
+          "student_count": 3,
+          "avg_hsc": 4.82,
+          "avg_ssc": 4.77,
+          "avg_previous_gpa": 4.67
+        },
+        {
+          "Parent_Education": "Postgraduate",
+          "student_count": 2,
+          "avg_hsc": 4.92,
+          "avg_ssc": 4.88,
+          "avg_previous_gpa": 4.8
+        }
+      ],
+      "internet_access": [
+        {
+          "Internet_Access": "Yes",
+          "student_count": 7,
+          "avg_hsc": 4.76,
+          "avg_ssc": 4.7,
+          "avg_previous_gpa": 4.61
+        },
+        {
+          "Internet_Access": "No",
+          "student_count": 3,
+          "avg_hsc": 3.88,
+          "avg_ssc": 3.9,
+          "avg_previous_gpa": 3.8
+        }
+      ],
+      "private_tuition": [
+        {
+          "Private_Tuition": "Yes",
+          "student_count": 6,
+          "avg_hsc": 4.64,
+          "avg_ssc": 4.58,
+          "avg_previous_gpa": 4.48
+        },
+        {
+          "Private_Tuition": "No",
+          "student_count": 4,
+          "avg_hsc": 4.28,
+          "avg_ssc": 4.28,
+          "avg_previous_gpa": 4.19
+        }
+      ],
+      "study_intensity": [
+        {
+          "Study_Intensity": "Low",
+          "student_count": 2,
+          "avg_hsc": 3.75,
+          "avg_ssc": 3.75,
+          "avg_previous_gpa": 3.65
+        },
+        {
+          "Study_Intensity": "Moderate",
+          "student_count": 5,
+          "avg_hsc": 4.54,
+          "avg_ssc": 4.5,
+          "avg_previous_gpa": 4.4
+        },
+        {
+          "Study_Intensity": "High",
+          "student_count": 3,
+          "avg_hsc": 4.92,
+          "avg_ssc": 4.87,
+          "avg_previous_gpa": 4.78
+        }
+      ],
+      "income_brackets": [
+        {
+          "Income_Bracket": "Low",
+          "student_count": 3,
+          "avg_hsc": 3.88,
+          "avg_ssc": 3.9,
+          "avg_previous_gpa": 3.8
+        },
+        {
+          "Income_Bracket": "Middle",
+          "student_count": 4,
+          "avg_hsc": 4.62,
+          "avg_ssc": 4.56,
+          "avg_previous_gpa": 4.45
+        },
+        {
+          "Income_Bracket": "High",
+          "student_count": 3,
+          "avg_hsc": 4.93,
+          "avg_ssc": 4.88,
+          "avg_previous_gpa": 4.82
+        }
+      ]
+    },
+    "correlations": {
+      "study_hours_vs_hsc": 0.962,
+      "attendance_vs_hsc": 0.9905,
+      "family_income_vs_hsc": 0.9107,
+      "previous_gpa_vs_hsc": 0.9944,
+      "ssc_vs_hsc": 0.9968,
+      "previous_gpa_vs_ssc": 0.9982
+    }
+  },
+  "analysis": {
+    "correlation_matrix": {
+      "Age": {
+        "Age": 1.0,
+        "Study_Hours": -0.4434,
+        "Attendance": -0.434,
+        "Family_Income": -0.4633,
+        "Previous_GPA": -0.4016,
+        "SSC_Result": -0.3909,
+        "HSC_Result": -0.4363
+      },
+      "Study_Hours": {
+        "Age": -0.4434,
+        "Study_Hours": 1.0,
+        "Attendance": 0.9818,
+        "Family_Income": 0.8989,
+        "Previous_GPA": 0.971,
+        "SSC_Result": 0.9672,
+        "HSC_Result": 0.962
+      },
+      "Attendance": {
+        "Age": -0.434,
+        "Study_Hours": 0.9818,
+        "Attendance": 1.0,
+        "Family_Income": 0.888,
+        "Previous_GPA": 0.9909,
+        "SSC_Result": 0.9907,
+        "HSC_Result": 0.9905
+      },
+      "Family_Income": {
+        "Age": -0.4633,
+        "Study_Hours": 0.8989,
+        "Attendance": 0.888,
+        "Family_Income": 1.0,
+        "Previous_GPA": 0.9211,
+        "SSC_Result": 0.915,
+        "HSC_Result": 0.9107
+      },
+      "Previous_GPA": {
+        "Age": -0.4016,
+        "Study_Hours": 0.971,
+        "Attendance": 0.9909,
+        "Family_Income": 0.9211,
+        "Previous_GPA": 1.0,
+        "SSC_Result": 0.9982,
+        "HSC_Result": 0.9944
+      },
+      "SSC_Result": {
+        "Age": -0.3909,
+        "Study_Hours": 0.9672,
+        "Attendance": 0.9907,
+        "Family_Income": 0.915,
+        "Previous_GPA": 0.9982,
+        "SSC_Result": 1.0,
+        "HSC_Result": 0.9968
+      },
+      "HSC_Result": {
+        "Age": -0.4363,
+        "Study_Hours": 0.962,
+        "Attendance": 0.9905,
+        "Family_Income": 0.9107,
+        "Previous_GPA": 0.9944,
+        "SSC_Result": 0.9968,
+        "HSC_Result": 1.0
+      }
+    },
+    "segments": {
+      "top_performers": [
+        {
+          "Student_ID": "BD202503",
+          "District": "Dhaka",
+          "School_Type": "Private",
+          "SSC_Result": 4.95,
+          "HSC_Result": 5.0
+        },
+        {
+          "Student_ID": "BD202501",
+          "District": "Dhaka",
+          "School_Type": "Public",
+          "SSC_Result": 4.9,
+          "HSC_Result": 4.95
+        },
+        {
+          "Student_ID": "BD202502",
+          "District": "Chattogram",
+          "School_Type": "Private",
+          "SSC_Result": 4.8,
+          "HSC_Result": 4.85
+        }
+      ],
+      "support_needed": [
+        {
+          "Student_ID": "BD202506",
+          "District": "Khulna",
+          "School_Type": "Public",
+          "SSC_Result": 3.6,
+          "HSC_Result": 3.55
+        },
+        {
+          "Student_ID": "BD202509",
+          "District": "Chattogram",
+          "School_Type": "Public",
+          "SSC_Result": 3.9,
+          "HSC_Result": 3.95
+        }
+      ],
+      "tier_breakdown": {
+        "Excellent": 6,
+        "Good": 2,
+        "Average": 2
+      },
+      "avg_gpa_improvement": 0.035
+    }
+  },
+  "charts": [
+    {
+      "id": "gender_distribution_pie",
+      "title": "Gender Distribution (Pie Chart)",
+      "filename": "gender_distribution_pie.png"
+    },
+    {
+      "id": "district_student_count_bar",
+      "title": "District-wise Student Count (Bar Chart)",
+      "filename": "district_student_count_bar.png"
+    },
+    {
+      "id": "school_type_comparison_bar",
+      "title": "School Type Comparison (Bar Chart)",
+      "filename": "school_type_comparison_bar.png"
+    },
+    {
+      "id": "study_hours_distribution_hist",
+      "title": "Study Hours Distribution (Histogram)",
+      "filename": "study_hours_distribution_hist.png"
+    },
+    {
+      "id": "attendance_distribution_hist",
+      "title": "Attendance Distribution (Histogram)",
+      "filename": "attendance_distribution_hist.png"
+    },
+    {
+      "id": "parent_education_analysis_bar",
+      "title": "Parent Education Analysis (Bar Chart)",
+      "filename": "parent_education_analysis_bar.png"
+    },
+    {
+      "id": "family_income_distribution_hist",
+      "title": "Family Income Distribution (Histogram)",
+      "filename": "family_income_distribution_hist.png"
+    },
+    {
+      "id": "study_hours_vs_hsc_scatter",
+      "title": "Study Hours vs HSC Result (Scatter Plot)",
+      "filename": "study_hours_vs_hsc_scatter.png"
+    },
+    {
+      "id": "attendance_vs_hsc_scatter",
+      "title": "Attendance vs HSC Result (Scatter Plot)",
+      "filename": "attendance_vs_hsc_scatter.png"
+    },
+    {
+      "id": "previous_gpa_vs_hsc_scatter",
+      "title": "Previous GPA vs HSC Result (Scatter Plot)",
+      "filename": "previous_gpa_vs_hsc_scatter.png"
+    },
+    {
+      "id": "ssc_vs_hsc_scatter",
+      "title": "SSC vs HSC Result (Scatter Plot)",
+      "filename": "ssc_vs_hsc_scatter.png"
+    },
+    {
+      "id": "correlation_heatmap",
+      "title": "Correlation Heatmap",
+      "filename": "correlation_heatmap.png"
+    },
+    {
+      "id": "internet_access_comparison_bar",
+      "title": "Internet Access Comparison (Bar Chart)",
+      "filename": "internet_access_comparison_bar.png"
+    },
+    {
+      "id": "private_tuition_comparison_bar",
+      "title": "Private Tuition Comparison (Bar Chart)",
+      "filename": "private_tuition_comparison_bar.png"
+    }
+  ],
+  "insights": [
+    {
+      "id": "q1",
+      "question": "1. What is the total number of students?",
+      "answer": "There are 10 unique student records in the cleaned dataset."
+    },
+    {
+      "id": "q2",
+      "question": "2. What is the average HSC result?",
+      "answer": "The overall average HSC GPA is 4.50 out of 5.00."
+    },
+    {
+      "id": "q3",
+      "question": "3. What is the average SSC result?",
+      "answer": "The overall average SSC GPA is 4.46 out of 5.00."
+    },
+    {
+      "id": "q4",
+      "question": "4. Which district has the highest average HSC result?",
+      "answer": "Dhaka leads all districts with an average HSC GPA of 4.97."
+    },
+    {
+      "id": "q5",
+      "question": "5. What is the relationship between study hours and HSC results?",
+      "answer": "Study hours show a strong positive correlation (r = 0.9620) with HSC GPA; students studying more hours consistently achieve higher scores."
+    },
+    {
+      "id": "q6",
+      "question": "6. What is the relationship between attendance and HSC results?",
+      "answer": "Attendance correlates strongly and positively with HSC GPA (r = 0.9905), with an average attendance of 86.90%."
+    },
+    {
+      "id": "q7",
+      "question": "7. How do public and private school results compare?",
+      "answer": "Private school students average 4.84 HSC GPA compared to 4.27 for public school students."
+    },
+    {
+      "id": "q8",
+      "question": "8. How does parent education relate to academic performance?",
+      "answer": "Average HSC GPA rises with parental education level (Primary: 3.55, Secondary: 4.05, Higher Secondary: 4.5, Graduate: 4.82, Postgraduate: 4.92)."
+    },
+    {
+      "id": "q9",
+      "question": "9. How does family income relate to HSC results?",
+      "answer": "Family income has a positive correlation (r = 0.9107) with HSC GPA (mean monthly income: 51,000 BDT)."
+    },
+    {
+      "id": "q10",
+      "question": "10. Do students with internet access show different performance?",
+      "answer": "Yes: students with internet access average 4.76 HSC GPA versus 3.88 for those without internet access."
+    },
+    {
+      "id": "q11",
+      "question": "11. How does private tuition relate to HSC results?",
+      "answer": "Students receiving private tuition average 4.64 HSC GPA compared to 4.28 for those without private tuition."
+    },
+    {
+      "id": "q12",
+      "question": "12. What is the relationship between Previous GPA, SSC Result and HSC Result?",
+      "answer": "All three academic milestones track tightly together (Previous GPA\u2194HSC r = 0.9944, SSC\u2194HSC r = 0.9968, Previous GPA\u2194SSC r = 0.9982), with an average SSC-to-HSC change of +0.04 GPA."
+    }
+  ],
+  "records": [
+    {
+      "Student_ID": "BD202501",
+      "Age": 18,
+      "Gender": "Male",
+      "District": "Dhaka",
+      "School_Type": "Public",
+      "Study_Hours": 6.5,
+      "Attendance": 95.0,
+      "Parent_Education": "Graduate",
+      "Family_Income": 65000.0,
+      "Internet_Access": "Yes",
+      "Private_Tuition": "Yes",
+      "Previous_GPA": 4.85,
+      "SSC_Result": 4.9,
+      "HSC_Result": 4.95,
+      "GPA_Improvement": 0.05,
+      "Average_Academic_GPA": 4.9,
+      "Performance_Tier": "Excellent",
+      "Study_Intensity": "High",
+      "Income_Bracket": "High"
+    },
+    {
+      "Student_ID": "BD202502",
+      "Age": 18,
+      "Gender": "Female",
+      "District": "Chattogram",
+      "School_Type": "Private",
+      "Study_Hours": 5.5,
+      "Attendance": 90.0,
+      "Parent_Education": "Postgraduate",
+      "Family_Income": 78000.0,
+      "Internet_Access": "Yes",
+      "Private_Tuition": "Yes",
+      "Previous_GPA": 4.7,
+      "SSC_Result": 4.8,
+      "HSC_Result": 4.85,
+      "GPA_Improvement": 0.05,
+      "Average_Academic_GPA": 4.78,
+      "Performance_Tier": "Excellent",
+      "Study_Intensity": "Moderate",
+      "Income_Bracket": "High"
+    },
+    {
+      "Student_ID": "BD202503",
+      "Age": 17,
+      "Gender": "Male",
+      "District": "Dhaka",
+      "School_Type": "Private",
+      "Study_Hours": 7.0,
+      "Attendance": 96.0,
+      "Parent_Education": "Postgraduate",
+      "Family_Income": 85000.0,
+      "Internet_Access": "Yes",
+      "Private_Tuition": "No",
+      "Previous_GPA": 4.9,
+      "SSC_Result": 4.95,
+      "HSC_Result": 5.0,
+      "GPA_Improvement": 0.05,
+      "Average_Academic_GPA": 4.95,
+      "Performance_Tier": "Excellent",
+      "Study_Intensity": "High",
+      "Income_Bracket": "High"
+    },
+    {
+      "Student_ID": "BD202504",
+      "Age": 19,
+      "Gender": "Female",
+      "District": "Rajshahi",
+      "School_Type": "Public",
+      "Study_Hours": 4.0,
+      "Attendance": 82.0,
+      "Parent_Education": "Secondary",
+      "Family_Income": 28000.0,
+      "Internet_Access": "No",
+      "Private_Tuition": "No",
+      "Previous_GPA": 4.1,
+      "SSC_Result": 4.2,
+      "HSC_Result": 4.15,
+      "GPA_Improvement": -0.05,
+      "Average_Academic_GPA": 4.15,
+      "Performance_Tier": "Good",
+      "Study_Intensity": "Moderate",
+      "Income_Bracket": "Low"
+    },
+    {
+      "Student_ID": "BD202505",
+      "Age": 18,
+      "Gender": "Male",
+      "District": "Sylhet",
+      "School_Type": "Public",
+      "Study_Hours": 5.0,
+      "Attendance": 88.0,
+      "Parent_Education": "Higher Secondary",
+      "Family_Income": 42000.0,
+      "Internet_Access": "Yes",
+      "Private_Tuition": "Yes",
+      "Previous_GPA": 4.4,
+      "SSC_Result": 4.5,
+      "HSC_Result": 4.6,
+      "GPA_Improvement": 0.1,
+      "Average_Academic_GPA": 4.5,
+      "Performance_Tier": "Excellent",
+      "Study_Intensity": "Moderate",
+      "Income_Bracket": "Middle"
+    },
+    {
+      "Student_ID": "BD202506",
+      "Age": 19,
+      "Gender": "Female",
+      "District": "Khulna",
+      "School_Type": "Public",
+      "Study_Hours": 3.0,
+      "Attendance": 72.0,
+      "Parent_Education": "Primary",
+      "Family_Income": 18000.0,
+      "Internet_Access": "No",
+      "Private_Tuition": "No",
+      "Previous_GPA": 3.5,
+      "SSC_Result": 3.6,
+      "HSC_Result": 3.55,
+      "GPA_Improvement": -0.05,
+      "Average_Academic_GPA": 3.55,
+      "Performance_Tier": "Average",
+      "Study_Intensity": "Low",
+      "Income_Bracket": "Low"
+    },
+    {
+      "Student_ID": "BD202507",
+      "Age": 18,
+      "Gender": "Male",
+      "District": "Rajshahi",
+      "School_Type": "Private",
+      "Study_Hours": 6.0,
+      "Attendance": 92.0,
+      "Parent_Education": "Graduate",
+      "Family_Income": 55000.0,
+      "Internet_Access": "Yes",
+      "Private_Tuition": "Yes",
+      "Previous_GPA": 4.6,
+      "SSC_Result": 4.75,
+      "HSC_Result": 4.8,
+      "GPA_Improvement": 0.05,
+      "Average_Academic_GPA": 4.72,
+      "Performance_Tier": "Excellent",
+      "Study_Intensity": "High",
+      "Income_Bracket": "Middle"
+    },
+    {
+      "Student_ID": "BD202508",
+      "Age": 18,
+      "Gender": "Female",
+      "District": "Barishal",
+      "School_Type": "Public",
+      "Study_Hours": 4.5,
+      "Attendance": 85.0,
+      "Parent_Education": "Higher Secondary",
+      "Family_Income": 55000.0,
+      "Internet_Access": "Yes",
+      "Private_Tuition": "No",
+      "Previous_GPA": 4.25,
+      "SSC_Result": 4.35,
+      "HSC_Result": 4.4,
+      "GPA_Improvement": 0.05,
+      "Average_Academic_GPA": 4.33,
+      "Performance_Tier": "Good",
+      "Study_Intensity": "Moderate",
+      "Income_Bracket": "Middle"
+    },
+    {
+      "Student_ID": "BD202509",
+      "Age": 17,
+      "Gender": "Male",
+      "District": "Chattogram",
+      "School_Type": "Public",
+      "Study_Hours": 3.5,
+      "Attendance": 78.0,
+      "Parent_Education": "Secondary",
+      "Family_Income": 24000.0,
+      "Internet_Access": "No",
+      "Private_Tuition": "Yes",
+      "Previous_GPA": 3.8,
+      "SSC_Result": 3.9,
+      "HSC_Result": 3.95,
+      "GPA_Improvement": 0.05,
+      "Average_Academic_GPA": 3.88,
+      "Performance_Tier": "Average",
+      "Study_Intensity": "Low",
+      "Income_Bracket": "Low"
+    },
+    {
+      "Student_ID": "BD202510",
+      "Age": 18,
+      "Gender": "Female",
+      "District": "Sylhet",
+      "School_Type": "Private",
+      "Study_Hours": 5.8,
+      "Attendance": 91.0,
+      "Parent_Education": "Graduate",
+      "Family_Income": 60000.0,
+      "Internet_Access": "Yes",
+      "Private_Tuition": "Yes",
+      "Previous_GPA": 4.55,
+      "SSC_Result": 4.65,
+      "HSC_Result": 4.7,
+      "GPA_Improvement": 0.05,
+      "Average_Academic_GPA": 4.63,
+      "Performance_Tier": "Excellent",
+      "Study_Intensity": "Moderate",
+      "Income_Bracket": "Middle"
+    }
+  ]
+}
